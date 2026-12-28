@@ -1,5 +1,8 @@
 # 🗺️ sermaye-haritasi (Global Capital Mapping Engine)
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ![Sermaye Haritası Banner](assets/banner.png)
 
 > *"Kapitalizm bir uygarlık meselesidir; yüzyılların birikimini, toplumların ruhunu ve coğrafyanın kaderini tek bir bilançoda eritir."*  
